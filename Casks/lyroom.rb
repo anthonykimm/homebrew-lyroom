@@ -31,9 +31,9 @@ cask "lyroom" do
 
   zap trash: [
     "~/Library/Application Support/Lyroom",
-    "~/Library/Preferences/com.lyroom.app.plist",
     "~/Library/Caches/com.lyroom.app",
     "~/Library/Logs/Lyroom",
+    "~/Library/Preferences/com.lyroom.app.plist",
     "~/Library/Saved Application State/com.lyroom.app.savedState",
   ]
 end
